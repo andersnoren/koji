@@ -20,9 +20,9 @@ Do you want to support the continued development of Koji? You can send me a PayP
 
 ## Requirements
 - WordPress 4.5+
-- PHP 5.4+
+- PHP 7.4+
 - License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html) or later
 
 ## Resources
 - [About Koji](https://andersnoren.se/teman/koji-wordpress-theme/)
-- [Koji demo site](https://andersnoren.se/themes/koji/)
+- [Koji demo site](https://koji.andersnoren.se)
