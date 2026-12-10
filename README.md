@@ -1,5 +1,14 @@
 # Koji
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/koji?label=WordPress.org)](https://wordpress.org/themes/koji/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/koji)](https://wordpress.org/themes/koji/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/koji)](https://wordpress.org/support/theme/koji/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.5+](https://img.shields.io/badge/WordPress-4.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-koji.andersnoren.se-1f1f1f)](https://koji.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=koji)
+
 Koji is a clean and lightweight theme for bloggers. It features a masonry grid on the archive pages, a beautiful and minimal design, Block Editor/Gutenberg support, widget areas in the sidebar and the footer, infinite scroll loading that can be set to load more posts on button click or when the visitor reaches the bottom of the page, settings for what post meta to display on archive pages and on single posts, icon links to social media pages, custom logo support, a search overlay that can be accessed from any page, and much more.
 
 ![Koji](https://github.com/andersnoren/koji/blob/master/screenshot.jpg)
@@ -7,7 +16,7 @@ Koji is a clean and lightweight theme for bloggers. It features a masonry grid o
 You can download the latest stable release of Koji [from WordPress.org](https://wordpress.org/themes/koji/).
 
 ## Installing Koji
-1. Download the latest stable version of Koji through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Koji”. You can also download it from [WordPress.org](https://wordpress.org/themes/koji/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
